@@ -17,7 +17,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const chart = calculateBaziChart(input);
+    const chart = await calculateBaziChart(input);
     const elementsGrid = createElementsGrid(chart);
     const page = await generateYearPage(input, elementsGrid, Math.trunc(year));
 

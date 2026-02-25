@@ -204,7 +204,7 @@ export async function generateYearPage(
   year: number,
 ): Promise<StoryYearResponse> {
   const yearAdjustedInput = buildYearAdjustedInput(input, year);
-  const yearChart = calculateBaziChart(yearAdjustedInput);
+  const yearChart = await calculateBaziChart(yearAdjustedInput);
   const annualElementsGrid = createElementsGrid(yearChart);
   const natalTheme = topElementsSummary(elementsGrid);
   const annualTheme = topElementsSummary(annualElementsGrid);
@@ -243,7 +243,7 @@ export async function generateYearPage(
 }
 
 export async function generateStoryStart(input: BirthInput): Promise<StoryStartResponse> {
-  const chart = calculateBaziChart(input);
+  const chart = await calculateBaziChart(input);
   const elementsGrid = createElementsGrid(chart);
   const life = await generateLifePage(input, elementsGrid);
   const years = getYearList(input);
