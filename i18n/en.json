@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "Continue",
+    "close": "Close"
+  },
+  "language": {
+    "switchAria": "Switch language",
+    "shortEn": "EN",
+    "shortZh": "中文"
+  },
+  "landing": {
+    "title": "Celestial Storybook",
+    "subtitle": "Touch the book to begin your cosmic reading.",
+    "heroHint": "Tap to open",
+    "openBookAria": "Open birth details form",
+    "modalTitle": "Your Birth Details",
+    "modalDescription": "These details guide the first chapter of your story.",
+    "birthDate": "Birth Date",
+    "birthTime": "Birth Time",
+    "birthPlace": "Birth Place",
+    "birthPlacePlaceholder": "City, Region, Country",
+    "birthPlaceNoResults": "No matching cities. Keep typing."
+  },
+  "story": {
+    "title": "Your Celestial Story",
+    "subtitle": "Page one reveals your elemental imprint, then each turn opens a new annual chapter.",
+    "year": "Year",
+    "advice": "Advice",
+    "previous": "Prev",
+    "next": "Next",
+    "empty": "No story pages available.",
+    "birthSummary": "Birth Input",
+    "date": "Date",
+    "time": "Time",
+    "place": "Place",
+    "missingBirth": "Birth details are missing. Return to the cover page and enter your birth date, time, and place.",
+    "loading": "Preparing your story...",
+    "loadError": "Unable to load your story right now.",
+    "retry": "Retry",
+    "yearError": "Unable to generate this year page.",
+    "regenerateError": "Unable to regenerate this page right now.",
+    "generating": "Generating this page...",
+    "regenerate": "Regenerate",
+    "regenerating": "Regenerating...",
+    "lifeOverview": "Life Overview",
+    "paintingAlt": "Life painting",
+    "page": "Page",
+    "backToInput": "Back to Input",
+    "yearEnergy": "Year Energy",
+    "baziGrid": "Eight Element Positions",
+    "pillarYear": "Year",
+    "pillarMonth": "Month",
+    "pillarDay": "Day",
+    "pillarHour": "Hour"
+  }
+}

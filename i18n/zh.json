@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "继续",
+    "close": "关闭"
+  },
+  "language": {
+    "switchAria": "切换语言",
+    "shortEn": "EN",
+    "shortZh": "中文"
+  },
+  "landing": {
+    "title": "星轨故事书",
+    "subtitle": "触碰这本书，开启你的星空阅读。",
+    "heroHint": "点击开启",
+    "openBookAria": "打开出生信息表单",
+    "modalTitle": "你的出生信息",
+    "modalDescription": "这些信息将用于生成故事的第一章。",
+    "birthDate": "出生日期",
+    "birthTime": "出生时间",
+    "birthPlace": "出生地点",
+    "birthPlacePlaceholder": "城市，地区，国家",
+    "birthPlaceNoResults": "没有匹配城市，请继续输入。"
+  },
+  "story": {
+    "title": "你的天命故事",
+    "subtitle": "第一页展示你的元素印记，翻页后按年份查看流年章节。",
+    "year": "年份",
+    "advice": "建议",
+    "previous": "上一页",
+    "next": "下一页",
+    "empty": "暂无可显示的故事页面。",
+    "birthSummary": "出生输入",
+    "date": "日期",
+    "time": "时间",
+    "place": "地点",
+    "missingBirth": "缺少出生信息，请返回封面重新输入出生日期、时间和地点。",
+    "loading": "正在生成你的故事...",
+    "loadError": "暂时无法加载故事。",
+    "retry": "重试",
+    "yearError": "该年份页面生成失败。",
+    "regenerateError": "当前页面重新生成失败。",
+    "generating": "正在生成页面内容...",
+    "regenerate": "重新生成",
+    "regenerating": "生成中...",
+    "lifeOverview": "人生总览",
+    "paintingAlt": "生命画卷",
+    "page": "页码",
+    "baziGrid": "八字元素位",
+    "pillarYear": "年柱",
+    "pillarMonth": "月柱",
+    "pillarDay": "日柱",
+    "pillarHour": "时柱",
+    "backToInput": "返回输入页",
+    "yearEnergy": "年能量"
+  }
+}
